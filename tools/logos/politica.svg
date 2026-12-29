@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200" width="1024" height="1024">
+  <defs><clipPath id="d"><circle r="96"/></clipPath></defs>
+  <g clip-path="url(#d)">
+    <circle r="100" fill="#fff"/>
+    <circle r="71" fill="none" stroke="#818CF8" stroke-width="30"/>
+    <g fill="#1B1E38">
+      <circle cx="0" cy="-71" r="6"/><circle cx="61.5" cy="-35.5" r="5"/><circle cx="61.5" cy="35.5" r="5"/>
+      <circle cx="0" cy="71" r="6"/><circle cx="-61.5" cy="35.5" r="5"/><circle cx="-61.5" cy="-35.5" r="5"/>
+    </g>
+    <!-- Frontón clásico / Ágora con 3 columnas -->
+    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-46 -12 L0 -46 L46 -12 Z"/>
+      <rect x="-42" y="-12" width="84" height="10" rx="2"/>
+      <rect x="-32" y="-2" width="12" height="36" rx="2"/>
+      <rect x="-6" y="-2" width="12" height="36" rx="2"/>
+      <rect x="20" y="-2" width="12" height="36" rx="2"/>
+      <rect x="-44" y="34" width="88" height="12" rx="3"/>
+    </g>
+    <path d="M-46 -12 L0 -46 L46 -12 Z" fill="#818CF8" stroke="#1B1E38" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="-42" y="-12" width="84" height="9" rx="2" fill="#1B1E38"/>
+    <rect x="-31" y="-3" width="11" height="37" rx="2" fill="#1B1E38"/>
+    <rect x="-5.5" y="-3" width="11" height="37" rx="2" fill="#818CF8" stroke="#1B1E38" stroke-width="3"/>
+    <rect x="20" y="-3" width="11" height="37" rx="2" fill="#1B1E38"/>
+    <rect x="-44" y="34" width="88" height="12" rx="3" fill="#1B1E38"/>
+  </g>
+</svg>

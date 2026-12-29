@@ -1,0 +1,22 @@
+{
+  "id": "/?humanas",
+  "name": "Humanas Medellín",
+  "short_name": "Humanas UNAL",
+  "description": "Los pregrados de la Facultad de Ciencias Humanas y Económicas de la UNAL Medellín, rutas, herramientas, información y horarios.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f3ef",
+  "theme_color": "#f68562",
+  "lang": "es-CO",
+  "icons": [
+    { "src": "/img/app/icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "/img/app/icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "/img/app/icono-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "shortcuts": [
+    { "name": "Rutas del intercampus", "short_name": "Rutas", "url": "/rutas", "icons": [{ "src": "/img/app/icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Herramientas", "short_name": "Herramientas", "url": "/herramientas", "icons": [{ "src": "/img/app/icono-192.png", "sizes": "192x192", "type": "image/png" }] },
+    { "name": "Información", "short_name": "Información", "url": "/informacion", "icons": [{ "src": "/img/app/icono-192.png", "sizes": "192x192", "type": "image/png" }] }
+  ]
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-100 -100 200 200" width="1024" height="1024">
+  <defs><clipPath id="d"><circle r="96"/></clipPath></defs>
+  <g clip-path="url(#d)">
+    <circle r="100" fill="#fff"/>
+    <circle r="71" fill="none" stroke="#FB7185" stroke-width="30"/>
+    <g fill="#2B1418">
+      <path transform="rotate(0) translate(0 -71)" d="M0 -8L6.5 0L0 8L-6.5 0Z"/>
+      <path transform="rotate(90) translate(0 -71)" d="M0 -8L6.5 0L0 8L-6.5 0Z"/>
+      <path transform="rotate(180) translate(0 -71)" d="M0 -8L6.5 0L0 8L-6.5 0Z"/>
+      <path transform="rotate(270) translate(0 -71)" d="M0 -8L6.5 0L0 8L-6.5 0Z"/>
+    </g>
+    <!-- Reloj de arena / archivo abierto histórico -->
+    <g fill="#fff" stroke="#fff" stroke-width="11" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M-26 -42 H26 C26 -18 8 -6 8 0 C8 6 26 18 26 42 H-26 C-26 18 -8 6 -8 0 C-8 -6 -26 -18 -26 -42Z"/>
+      <rect x="-36" y="-48" width="72" height="10" rx="4"/>
+      <rect x="-36" y="38" width="72" height="10" rx="4"/>
+    </g>
+    <path d="M-25 -40 H25 C25 -17 7 -5 7 0 C7 5 25 17 25 40 H-25 C-25 17 -7 5 -7 0 C-7 -5 -25 -17 -25 -40Z" fill="#2B1418"/>
+    <path d="M-16 -26 H16 C12 -14 4 -8 0 -6 C-4 -8 -12 -14 -16 -26Z" fill="#FB7185"/>
+    <path d="M-18 36 C-12 20 -3 14 0 12 C3 14 12 20 18 36 Z" fill="#FB7185"/>
+    <rect x="-36" y="-48" width="72" height="10" rx="4" fill="#2B1418"/>
+    <rect x="-36" y="38" width="72" height="10" rx="4" fill="#2B1418"/>
+  </g>
+</svg>
