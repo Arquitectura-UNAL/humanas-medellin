@@ -6,6 +6,12 @@ Todos los cambios relevantes de Humanas Medellín se documentan aquí. El format
 
 ## [Sin publicar]
 
+## [0.15.0] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: Economía política I y Economía y medio ambiente con su oferta 2027-1.
+
 ## [0.14.0] - 2026-12-29
 
 ### Añadido
