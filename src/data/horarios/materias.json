@@ -4,7 +4,7 @@
 "3006669":{"nombre":"Historia del arte I","creditos":3,"pide":[],"al":"2026-12-29","grupos":[["1",["Sandra Carolina Chacon Bernal"],6,"",[[2,14,17,"25-301",0]]]]},
 "3006671":{"nombre":"Historia del arte III","creditos":3,"pide":[],"al":"2026-12-28","sem":"2027-1","grupos":[["1",["Pedro Antonio Agudelo Rendón"],30,"",[[3,9,12,"24-404",0]]]]},
 "3006760":{"nombre":"Legislación laboral y pública","creditos":3,"pide":[],"al":"2026-12-29","sem":"2027-1","grupos":[["1",["Paula Andrea Usquiano Yepes"],40,"",[[2,6,8,"24-108",0],[4,6,8,"24-108",0]]]]},
-"3006914":{"nombre":"Estadística I","creditos":4,"pide":[],"al":"2026-12-29","grupos":[["1",["Olga Alexandra Bustos Giraldo"],38,"",[[1,18,20,"46-301-302",0],[3,18,20,"46-301-302",0]]],["2",["Mario Cesar Jaramillo Elorza"],22,"",[[2,8,10,"12-103",0],[4,8,10,"12-103",0]]]]},
+"3006914":{"nombre":"Estadística I","creditos":4,"pide":[],"al":"2026-12-29","sem":"2027-1","grupos":[["1",["Olga Alexandra Bustos Giraldo"],70,"",[[1,18,20,"46-301-302",0],[3,18,20,"46-301-302",0]]]]},
 "3006915":{"nombre":"Estadística II","creditos":4,"pide":["Estadística I"],"al":"2026-12-28","sem":"2027-1","grupos":[["1",["Jhonatan Cardona Jimenez"],70,"",[[1,14,16,"46-301-302",0],[3,14,16,"46-301-302",0]]],["2",["Monitor Ciencias"],70,"",[[1,6,8,"12-101",0],[3,6,8,"12-101",0]]]]},
 "3006931":{"nombre":"Introducción al manejo de datos estadísticos","creditos":4,"pide":[],"al":"2026-12-29","grupos":[["1",["Julieth Veronica Guarin Escudero"],11,"",[[1,12,14,"12-202",0],[3,12,14,"12-202",0]]]]},
 "3007084":{"nombre":"Economía y medio ambiente","creditos":3,"pide":["Microeconomía II"],"al":"2026-12-29","grupos":[["1",["Sergio Alonso Orrego Suaza"],9,"",[[1,12,14,"14-302",0],[3,12,14,"14-302",0]]]]},

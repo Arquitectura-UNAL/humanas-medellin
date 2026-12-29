@@ -1,6 +1,6 @@
 {
   "name": "humanas-medellin",
-  "version": "0.12.1",
+  "version": "0.13.0",
   "description": "Hub estudiantil de la Facultad de Ciencias Humanas y Económicas, UNAL Medellín",
   "private": true,
   "type": "module",
