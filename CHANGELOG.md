@@ -6,6 +6,12 @@ Todos los cambios relevantes de Humanas Medellín se documentan aquí. El format
 
 ## [Sin publicar]
 
+## [0.12.1] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: «¿Eres de otra facultad?» resalta más.
+
 ## [0.12.0] - 2026-12-29
 
 ### Añadido
