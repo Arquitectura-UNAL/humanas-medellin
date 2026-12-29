@@ -6,6 +6,12 @@ Todos los cambios relevantes de Humanas Medellín se documentan aquí. El format
 
 ## [Sin publicar]
 
+## [0.16.0] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: oferta 2027-1 de Historia, con un agradecimiento.
+
 ## [0.15.0] - 2026-12-29
 
 ### Cambiado
