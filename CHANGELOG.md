@@ -6,6 +6,10 @@ Todos los cambios relevantes de Humanas Medellín se documentan aquí. El format
 
 ## [Sin publicar]
 
+### Corregido
+
+- El script de la base de los contadores usa los nombres y carreras de esta facultad.
+
 ## [0.16.2] - 2026-12-29
 
 ### Cambiado
