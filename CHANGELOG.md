@@ -6,6 +6,12 @@ Todos los cambios relevantes de Humanas Medellín se documentan aquí. El format
 
 ## [Sin publicar]
 
+## [0.9.0] - 2026-12-29
+
+### Cambiado
+
+- «Cuadra tu horario»: los cursos de inglés compartidos, con la oferta 2027-1.
+
 ## [0.8.0] - 2026-12-29
 
 ### Añadido
